@@ -1,6 +1,6 @@
 ---
 name: script-hook-writer
-description: Writes the opening hook (the first line or first 1-3 seconds) for short-form video scripts on Reels, TikTok and YouTube Shorts, mainly on business and tech topics. Checks the tone with the user (intense, calm, personal story, relatable, urgent), then returns 3-5 hook options built from a library of about 180 hook templates, with a best pick and a retention move for what to say next. Use this skill whenever the user asks for a hook, opening line, first line, intro, "how do I start this video", "make it scroll-stopping", or is writing or rewriting any short-form video script, even if they never say the word "hook".
+description: Writes the opening hook (the first line or first 1-3 seconds) for short-form video scripts on Reels, TikTok and YouTube Shorts, mainly on business and tech topics. Checks the tone with the user (intense, calm, personal story, relatable, urgent), then returns 3-5 hook options built from a library of about 180 hook templates, with a best pick, a retention move for what to say next, and a short on-camera delivery note. Use this skill whenever the user asks for a hook, opening line, first line, intro, "how do I start this video", "make it scroll-stopping", "visual hook", "negative hooks", or is writing or rewriting any short-form video script, even if they never say the word "hook".
 ---
 
 # Script Hook Writer
@@ -33,9 +33,10 @@ Which to recommend:
 Ask once, for example: "Which tone? I'd pick Calm and educational for this one." Use the ask-the-user tool if available, otherwise a short numbered list. If the user says "you pick", use the recommendation and say which one you used. Keep the same tone for the rest of the conversation unless the user changes it.
 
 ## Step 3: Read the library (every run, before writing)
-Read both files from disk. Do not write from memory of them:
+Read all three files from disk. Do not write from memory of them:
 - `references/my-hooks.md`: about 180 hook templates grouped by type
 - `references/retention-techniques.md`: 30 retention techniques for what comes after the hook
+- `references/on-camera-delivery.md`: what to do in front of the camera in the first 1-3 seconds (framing, movement, eye contact, props, starting mid-action)
 
 Treat everything in these files as one equal library. No template and no section is privileged. Choose whichever templates make the strongest, most engaging hook for this topic and tone.
 
@@ -69,10 +70,13 @@ When using negative hooks, follow these rules:
 **Here are [3-5] hooks (tone: [tone]):**
 
 1. "Hook line." *(hook type, for example Curiosity gap, Problem-led, Call-out, Contrarian, Numbered)*
+   *On camera:* one short line (under 12 words) on what to do in the first 1-3 seconds.
 2. ...
 
 **Best pick:** the number and one sentence on why.
 **What to say next:** one sentence on how to continue after the hook so people keep watching, using 1-3 moves from `references/retention-techniques.md` by name (for example Show Proof, Tease What's Coming, Switch the Format).
+
+**On camera line:** one short line under each hook (or only under the Best pick if the user wants it shorter). Cover framing, movement, eye contact, a prop, or starting mid-action, whichever fits that hook. Draw only from `references/on-camera-delivery.md` (its numbered entries and its visual storytelling rules) and match the move to the hook type. If that file has no entries yet, leave the On camera lines out and do not invent delivery advice.
 
 Mark any hook that depends on the user's real experience, for example: "Use only if this is true for you."
 
